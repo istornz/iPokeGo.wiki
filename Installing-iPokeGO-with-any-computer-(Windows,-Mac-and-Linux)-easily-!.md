@@ -1,6 +1,6 @@
 # Needed
 
-* IPA file of the app (available in release folder).
+* IPA file of the app (available [**here**](https://github.com/istornz/iPokeGo/releases)).
 * [**Cydia impactor**](http://www.cydiaimpactor.com/) available for Mac/Windows and Linux.
 * A computer 👍 
 * Your iDevice (iPhone/iPad or iPod Touch with iOS 8 or more).
