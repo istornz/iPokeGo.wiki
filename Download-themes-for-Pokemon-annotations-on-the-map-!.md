@@ -16,7 +16,7 @@ Before starting, be sure you are using the latest version of iPokeGO v2.5 (avail
 
 * On this page, you can see all your downloaded Themes. To download a new one, touch on "**+**" button at top left. 
 
-<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme2.png" width="270" height="480"/>
+<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme2V2.png" width="270"/>
 
 * You are now invited to enter the direct address of the theme (http://website.com/theme_xxxx.zip) and touch **Download**. A list of all available theme link is available from **HERE**.
 
