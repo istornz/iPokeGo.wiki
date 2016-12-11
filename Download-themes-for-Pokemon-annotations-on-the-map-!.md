@@ -28,7 +28,7 @@ Before starting, be sure you are using the latest version of iPokeGO v2.5 (avail
 
 * When the download is finished, your theme will be automatically recognized.
 
-<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme5.png" width="270" height="480"/>
+<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme5V2.png" width="270" height="480"/>
 
 * Jump to the next section to see how to install your fresh downloaded theme.
 
