@@ -61,7 +61,7 @@ Secondly, you can download the theme from your computer and copy the content of 
 
 * When your theme is recognized by the app, you just have to touch it.
 
-<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme6.png" width="270" height="480"/>
+<img src="http://dimitridessus.fr/img/iPokeGo/tuto/theming/theme6V2.png" width="270"/>
 
 * A popup will be fired, just touch "**Yes**" to begin the installation.
 
