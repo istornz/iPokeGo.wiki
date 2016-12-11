@@ -55,9 +55,9 @@ With this method you can install a theme downloaded from your computer to your i
 
 ## How to install a theme ?
 
-To install a theme, there is two method, firstly, you can download a **zip archive** from internet (or from your local server). Click **HERE** if you want to use this method.
+To install a theme, there is two method, firstly, you can download a **zip archive** from internet (or from your local server). Click [**HERE**](https://github.com/istornz/iPokeGo/wiki/Download-themes-for-Pokemon-annotations-on-the-map-!#download-a-theme) if you want to use this method.
 
-Secondly, you can download the theme from your computer and copy the content of the archive directly into the document folder of your iDevice using iTunes, iFunBox or other. Click **HERE** if you want to use this method.
+Secondly, you can download the theme from your computer and copy the content of the archive directly into the document folder of your iDevice using iTunes, iFunBox or other. Click [**HERE**](https://github.com/istornz/iPokeGo/wiki/Download-themes-for-Pokemon-annotations-on-the-map-!#download-a-theme-from-your-computer) if you want to use this method.
 
 * When your theme is recognized by the app, you just have to touch it.
 
