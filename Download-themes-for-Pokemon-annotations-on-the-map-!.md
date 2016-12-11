@@ -7,6 +7,8 @@ After receiving several emails from Niantic telling me to remove all Pokemon ima
 In this version, you can easily **download** any theme from internet and create your.
 Before starting, be sure you are using the latest version of iPokeGO v2.5 (available on the AppStore).
 
+You can create your own theme by following [**this tutorial**](https://github.com/istornz/iPokeGo/wiki/Create-your-own-theme).
+
 ## Download a theme
 
 * Launch iPokeGO on your iDevice and device and go on the settings page.
